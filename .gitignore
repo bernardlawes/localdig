@@ -1,0 +1,60 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test / lint / type caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# ---- Tool output (never commit recovered personal data) ----
+/edge_images_out/
+/*_out/
+/output/
+/out/
+/wallpapers/
+/thumbs/
+/dupes/
+/report.csv
+
+# Local scan targets / copied app data
+samples/
+scratch/
+*.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+thumbcache_*.db
+iconcache_*.db
+
+# Keep hand-made test fixtures even if they match a rule above
+!tests/fixtures/
+!tests/fixtures/**
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
